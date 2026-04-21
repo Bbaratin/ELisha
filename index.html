@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elisha — Israeli Street Food | Great Neck, NY</title>
+  <meta name="description" content="Elisha Street Food — Authentic Israeli street food in Great Neck, NY. Shawarma, falafel, sabich, hummus and more." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAVIGATION ═══════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Elisha home">
+        <span class="nav-logo-elisha">ELISHA</span>
+        <span class="nav-logo-sub">STREET FOOD</span>
+      </a>
+
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#signature">Shawarma</a></li>
+        <li><a href="#location">Visit Us</a></li>
+        <li><a href="#menu" class="nav-cta">Order Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section id="hero">
+    <!-- Three.js canvas injected here by three-scene.js -->
+    <canvas id="hero-canvas"></canvas>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-hebrew reveal-fade">אלישע</p>
+      <h1 class="hero-title reveal-up">
+        <span class="hero-title-elisha">ELISHA</span>
+        <span class="hero-title-sf">STREET FOOD</span>
+      </h1>
+      <p class="hero-tagline reveal-fade">Authentic Israeli flavors · Great Neck, New York</p>
+      <a href="#menu" class="btn btn-cream reveal-up">Explore The Menu</a>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ INTRO STRIP ═══════════════════════════ -->
+  <section id="intro-strip">
+    <div class="strip-inner">
+      <div class="strip-item">
+        <span class="strip-hebrew">שווארמה</span>
+        <span class="strip-en">Shawarma</span>
+      </div>
+      <div class="strip-dot" aria-hidden="true">·</div>
+      <div class="strip-item">
+        <span class="strip-hebrew">פלאפל</span>
+        <span class="strip-en">Falafel</span>
+      </div>
+      <div class="strip-dot" aria-hidden="true">·</div>
+      <div class="strip-item">
+        <span class="strip-hebrew">חומוס</span>
+        <span class="strip-en">Hummus</span>
+      </div>
+      <div class="strip-dot" aria-hidden="true">·</div>
+      <div class="strip-item">
+        <span class="strip-hebrew">סביח</span>
+        <span class="strip-en">Sabich</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ MENU ═══════════════════════════ -->
+  <section id="menu">
+    <div class="section-header">
+      <p class="section-eyebrow">— THE MENU —</p>
+      <h2 class="section-title">Taste of Israel</h2>
+      <p class="section-subtitle">Every dish crafted from scratch with spices brought from the heart of Tel Aviv.</p>
+    </div>
+
+    <div class="menu-grid">
+
+      <div class="menu-card" data-index="0">
+        <div class="menu-card-inner">
+          <div class="menu-card-icon">🥙</div>
+          <div class="menu-card-hebrew">שווארמה</div>
+          <h3 class="menu-card-name">Shawarma</h3>
+          <p class="menu-card-desc">Slow-roasted lamb & chicken on the spit, wrapped in warm laffa with tahini, Israeli salad, amba, and roasted garlic.</p>
+          <div class="menu-card-tag">Signature</div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-index="1">
+        <div class="menu-card-inner">
+          <div class="menu-card-icon">🧆</div>
+          <div class="menu-card-hebrew">פלאפל</div>
+          <h3 class="menu-card-name">Falafel</h3>
+          <p class="menu-card-desc">Crispy-golden chickpea fritters, freshly fried, stuffed in pita with hummus, pickled cabbage, and zhoug.</p>
+          <div class="menu-card-tag">Vegan</div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-index="2">
+        <div class="menu-card-inner">
+          <div class="menu-card-icon">🍔</div>
+          <div class="menu-card-hebrew">בורגר</div>
+          <h3 class="menu-card-name">Israeli Burger</h3>
+          <p class="menu-card-desc">Prime beef patty on a freshly baked challah bun, topped with caramelized onions, tahini spread, and house pickles.</p>
+          <div class="menu-card-tag">Fan Favorite</div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-index="3">
+        <div class="menu-card-inner">
+          <div class="menu-card-icon">🫙</div>
+          <div class="menu-card-hebrew">חומוס</div>
+          <h3 class="menu-card-name">Hummus Plate</h3>
+          <p class="menu-card-desc">Stone-ground chickpea hummus drizzled with extra-virgin olive oil, paprika, and warm pita triangles on the side.</p>
+          <div class="menu-card-tag">Vegan</div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-index="4">
+        <div class="menu-card-inner">
+          <div class="menu-card-icon">🍆</div>
+          <div class="menu-card-hebrew">סביח</div>
+          <h3 class="menu-card-name">Sabich</h3>
+          <p class="menu-card-desc">Fried eggplant and hard-boiled egg in pita, layered with hummus, amba mango sauce, tahini, and fresh herbs.</p>
+          <div class="menu-card-tag">Classic</div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-index="5">
+        <div class="menu-card-inner">
+          <div class="menu-card-icon">🍳</div>
+          <div class="menu-card-hebrew">שקשוקה</div>
+          <h3 class="menu-card-name">Shakshuka</h3>
+          <p class="menu-card-desc">Farm eggs poached in a spiced tomato and pepper sauce with harissa, crumbled feta, and crusty bread for dipping.</p>
+          <div class="menu-card-tag">Brunch</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="menu-footnote">
+      <p>All items available for dine-in or takeout · Catering available for events</p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ STORY ═══════════════════════════ -->
+  <section id="story">
+    <div class="story-inner">
+      <div class="story-text">
+        <p class="section-eyebrow">— OUR STORY —</p>
+        <h2 class="story-title">Born on the<br />Streets of Tel Aviv</h2>
+        <p class="story-quote">"אוכל טוב מאחד אנשים"</p>
+        <p class="story-quote-trans">Good food brings people together.</p>
+        <p class="story-body">
+          Elisha was born from a simple belief: the flavors of Israeli street food deserve a home in Great Neck. Named after the biblical prophet and inspired by the vibrant shuk markets of Tel Aviv and Jerusalem, we bring the warmth of Middle Eastern hospitality to Long Island.
+        </p>
+        <p class="story-body">
+          Every pita is baked fresh. Every spice blend is made in-house. From the spit-roasted shawarma to the stone-ground hummus, our food is a love letter to the land and people we come from.
+        </p>
+        <a href="#location" class="btn btn-outline">Find Us in Great Neck</a>
+      </div>
+
+      <div class="story-visual" aria-hidden="true">
+        <div class="story-orb">
+          <canvas id="story-canvas"></canvas>
+        </div>
+        <div class="story-badge">
+          <span class="badge-year">EST.</span>
+          <span class="badge-num">2024</span>
+          <span class="badge-city">Great Neck, NY</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ SIGNATURE ═══════════════════════════ -->
+  <section id="signature">
+    <div class="signature-bg-text" aria-hidden="true">שווארמה</div>
+    <div class="signature-inner">
+      <div class="signature-label">Signature Dish</div>
+      <h2 class="signature-title">THE<br />SHAWARMA</h2>
+      <p class="signature-sub">Slow-roasted for 12 hours on the spit</p>
+      <p class="signature-body">
+        Our shawarma is the reason Elisha exists. Lamb and chicken marinated overnight in a blend of 14 Middle Eastern spices, roasted slowly on a vertical rotisserie, then carved to order and nestled into warm, pillowy laffa. It's not fast food — it's the real thing.
+      </p>
+      <div class="signature-facts">
+        <div class="sig-fact">
+          <span class="sig-fact-num">14</span>
+          <span class="sig-fact-label">Spices</span>
+        </div>
+        <div class="sig-fact">
+          <span class="sig-fact-num">12h</span>
+          <span class="sig-fact-label">Roasted</span>
+        </div>
+        <div class="sig-fact">
+          <span class="sig-fact-num">1</span>
+          <span class="sig-fact-label">Bite to believe</span>
+        </div>
+      </div>
+      <a href="#menu" class="btn btn-cream">See Full Menu</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ LOCATION ═══════════════════════════ -->
+  <section id="location">
+    <div class="section-header section-header--light">
+      <p class="section-eyebrow">— VISIT US —</p>
+      <h2 class="section-title">Great Neck Plaza</h2>
+    </div>
+
+    <div class="location-inner">
+      <div class="location-map">
+        <iframe
+          title="Elisha Street Food location"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3019.7893828024!2d-73.7299!3d40.7873!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2815f5b3c1b77%3A0x4a4c1a8d4f3e2b9c!2s25+Cutter+Mill+Rd%2C+Great+Neck+Plaza%2C+NY+11021!5e0!3m2!1sen!2sus!4v1700000000000"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <div class="location-info">
+        <div class="info-block">
+          <h3 class="info-heading">Address</h3>
+          <p>25 Cutter Mill Rd</p>
+          <p>Great Neck Plaza, NY 11021</p>
+          <a href="https://maps.google.com/?q=25+Cutter+Mill+Rd+Great+Neck+NY+11021" target="_blank" rel="noopener" class="btn btn-sm btn-terracotta">Get Directions</a>
+        </div>
+
+        <div class="info-block">
+          <h3 class="info-heading">Hours</h3>
+          <table class="hours-table">
+            <tr><td>Mon – Thu</td><td>11:00 am – 9:00 pm</td></tr>
+            <tr><td>Fri – Sat</td><td>11:00 am – 10:00 pm</td></tr>
+            <tr><td>Sunday</td><td>12:00 pm – 8:00 pm</td></tr>
+          </table>
+        </div>
+
+        <div class="info-block">
+          <h3 class="info-heading">Contact</h3>
+          <p><a href="tel:+15164873200">(516) 487-3200</a></p>
+          <p><a href="mailto:hello@elishastreetfood.com">hello@elishastreetfood.com</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="footer-logo-elisha">ELISHA</span>
+            <span class="footer-logo-sf">STREET FOOD</span>
+          </div>
+          <p class="footer-tagline">Authentic Israeli flavors in the heart of Great Neck.</p>
+          <div class="footer-socials">
+            <a href="https://instagram.com/elishastreetfood" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://facebook.com/elishastreetfood" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#signature">Shawarma</a></li>
+            <li><a href="#location">Location & Hours</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-sister">
+          <h4>Sister Restaurant</h4>
+          <p>Looking for a sit-down fine dining experience?</p>
+          <a href="https://paprikacater.com" target="_blank" rel="noopener" class="sister-link">
+            <span class="sister-name">PAPRIKA</span>
+            <span class="sister-desc">Fine Israeli Cuisine</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Elisha Street Food · Great Neck, NY · All rights reserved</p>
+        <p class="footer-heb">אלישע — אוכל רחוב ישראלי</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════ SCRIPTS ═══════════════════════════ -->
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <script src="js/three-scene.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
